@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alerts</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#1315ed", "background-light": "#f6f6f8", "background-dark": "#101022", "card-dark": "#1C2530", "card-light": "#FFFFFF"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+          min-height: max(884px, 100dvh);
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display min-h-screen flex flex-col overflow-x-hidden antialiased selection:bg-primary/30">
+<header class="sticky top-0 z-20 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-colors duration-300">
+<div class="flex items-center justify-between px-5 py-4">
+<h1 class="text-2xl font-bold tracking-tight">Alerts</h1>
+<div class="flex gap-2">
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-200 dark:bg-[#233348] text-gray-600 dark:text-white hover:bg-gray-300 dark:hover:bg-[#2a3e58] transition-colors focus:outline-none focus:ring-2 focus:ring-primary/50" title="Mark all as read">
+<span class="material-symbols-outlined" style="font-size: 24px;">done_all</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col px-4 pb-24 pt-2">
+<div class="py-4 sticky top-[73px] z-10 bg-background-light dark:bg-background-dark transition-colors duration-300">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors" style="font-size: 24px;">search</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-3.5 bg-white dark:bg-[#233348] border-none rounded-2xl text-base placeholder-gray-400 dark:placeholder-gray-500 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary shadow-sm transition-all" placeholder="Search alerts..." type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-4 mt-2">
+<div class="group relative flex flex-col bg-white dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-red-100 dark:border-red-900/30 active:scale-[0.98] transition-all duration-200 cursor-pointer hover:shadow-md relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-red-500"></div>
+<div class="flex items-start justify-between gap-3 pl-2">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="flex items-center justify-center shrink-0 w-14 h-14 rounded-xl bg-red-500/10 text-red-500 relative">
+<span class="material-symbols-outlined fill-1" style="font-size: 28px;">dangerous</span>
+<span class="absolute top-2 right-2 w-2.5 h-2.5 bg-red-500 border-2 border-white dark:border-card-dark rounded-full"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white truncate">Phishing Attempt</h3>
+<div class="flex flex-col gap-0.5 mt-0.5">
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300 truncate">login-secure-bank.net</span>
+<span class="text-xs text-gray-400 dark:text-gray-500">Auto-blocked • 12 mins ago</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-3 shrink-0">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-red-500/10 text-red-600 dark:text-red-400 border border-red-200 dark:border-red-900/50">
+                    Critical
+                 </span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 group-hover:text-red-500 transition-colors" style="font-size: 20px;">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col bg-white dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 active:scale-[0.98] transition-all duration-200 cursor-pointer hover:shadow-md">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="flex items-center justify-center shrink-0 w-14 h-14 rounded-xl bg-orange-500/10 text-orange-500 relative">
+<span class="material-symbols-outlined fill-1" style="font-size: 28px;">password</span>
+<span class="absolute top-2 right-2 w-2.5 h-2.5 bg-orange-500 border-2 border-white dark:border-card-dark rounded-full"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white truncate">Password Leak</h3>
+<div class="flex flex-col gap-0.5 mt-0.5">
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300 truncate">streaming-plus.com</span>
+<span class="text-xs text-gray-400 dark:text-gray-500">Found in data breach • 2 hrs ago</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-3 shrink-0">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold bg-orange-500/10 text-orange-600 dark:text-orange-400">
+                    Action Required
+                 </span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 group-hover:text-orange-500 transition-colors" style="font-size: 20px;">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col bg-white dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 active:scale-[0.98] transition-all duration-200 cursor-pointer hover:shadow-md">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="flex items-center justify-center shrink-0 w-14 h-14 rounded-xl bg-red-500/10 text-red-500">
+<span class="material-symbols-outlined fill-1" style="font-size: 28px;">file_download_off</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white truncate">Malware Blocked</h3>
+<div class="flex flex-col gap-0.5 mt-0.5">
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300 truncate">free-driver-updater.exe</span>
+<span class="text-xs text-gray-400 dark:text-gray-500">Scan finished • Yesterday</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-3 shrink-0">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold bg-red-500/10 text-red-600 dark:text-red-400">
+                    Threat
+                 </span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 group-hover:text-red-500 transition-colors" style="font-size: 20px;">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col bg-white dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 active:scale-[0.98] transition-all duration-200 cursor-pointer hover:shadow-md">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="flex items-center justify-center shrink-0 w-14 h-14 rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined fill-1" style="font-size: 28px;">shield_with_heart</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white truncate">System Scan</h3>
+<div class="flex flex-col gap-0.5 mt-0.5">
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300 truncate">Background check complete</span>
+<span class="text-xs text-gray-400 dark:text-gray-500">Oct 24, 2023, 9:30 AM</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-3 shrink-0">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400">
+                    Info
+                 </span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 group-hover:text-primary transition-colors" style="font-size: 20px;">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="h-4"></div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-[#111822]/90 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 z-30">
+<div class="grid grid-cols-4 items-center pb-4">
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 28px;">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 28px;">history</span>
+<span class="text-[10px] font-medium">History</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-primary dark:text-primary">
+<span class="material-symbols-outlined fill-1" style="font-size: 28px;">notifications</span>
+<span class="text-[10px] font-medium">Alerts</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 28px;">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</button>
+</div>
+</nav>
+</body></html>

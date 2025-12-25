@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1C2530",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto overflow-x-hidden pb-10">
+<div class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark/95 backdrop-blur-sm p-4 justify-between border-b border-gray-200 dark:border-gray-800">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Settings</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Done</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col px-4 pt-2">
+<div class="mt-4 mb-6">
+<div class="flex flex-col gap-4 bg-surface-light dark:bg-surface-dark rounded-xl p-5 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-16 w-16 shrink-0 border-2 border-primary/20" data-alt="User profile picture of Alex Johnson" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUMvHGTxaTW4q8YZ9JukngLbAlPCNnlwoQFnFjJYaugznby6zSzZmcXmQEewUvwzJe8P0jgGyGF04M28sfb-y99hWosijoIns7yYc9hTLel5RQvD0UiUpQAfo5fNpcp0O36Wx6a2vepkaR7xkojUo5DciLPMFkM_Q81-PUYeASEy8RWlivOCjMHBho9CP3uEItN-NDRMoRwx2rcxTBAzc0_5Z_tovUYMGeEGeVzW0-YqA9anhN770aQIspfnZ--UawGrnHlkot7z8");'>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-white text-xl font-bold leading-tight truncate">Alex Johnson</p>
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal truncate">alex.j@example.com</p>
+<p class="text-primary text-xs font-bold mt-1 uppercase tracking-wide">Pro Plan Protected</p>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                    Manage Subscription
+                </button>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider px-3 mb-2">Permissions &amp; Integrations</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-purple-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">apps</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-medium truncate">Connected Apps</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Manage access for 3rd party apps</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-sm">3 Active</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-[20px]">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-pink-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">mark_email_read</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-medium truncate">Email Authorization</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Apps allowed to send emails</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-sm">Review</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-[20px]">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider px-3 mb-2">Authorized Applications</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-[#4A154B] shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-medium truncate">Slack</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Workspace Integration</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-[#0052CC] shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-medium truncate">Jira</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Issue Tracking Sync</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-orange-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">mark_email_unread</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-medium truncate">SendGrid</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Email Delivery Permission</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider px-3 mb-2">Security Preferences</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-green-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Real-time Protection</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-blue-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Web Shield</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">update</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Scan Frequency</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-sm">Daily</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-[20px]">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider px-3 mb-2">General</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-orange-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Notifications</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-slate-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">face</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Biometric Login</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-7 w-12 cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-colors">
+<div class="h-6 w-6 rounded-full bg-white shadow-sm transform transition-transform"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider px-3 mb-2">Support &amp; Legal</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-indigo-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Help Center</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[60px] justify-between border-b border-gray-100 dark:border-gray-800 cursor-pointer hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-teal-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<p class="text-slate-900 dark:text-white text-base font-medium flex-1 truncate">Privacy Policy</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-[20px]">chevron_right</span>
+</div>
+<button class="w-full flex items-center gap-4 px-4 min-h-[60px] justify-between hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors">
+<div class="flex items-center gap-3">
+<div class="text-white flex items-center justify-center rounded-lg bg-red-500 shrink-0 size-8">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</div>
+<p class="text-red-600 dark:text-red-400 text-base font-medium flex-1 truncate text-left">Sign Out</p>
+</div>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center py-6 gap-2">
+<div class="size-8 rounded-lg bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<p class="text-slate-400 dark:text-slate-600 text-xs font-medium">Version 2.4.1 (Build 204)</p>
+</div>
+</div>
+</div>
+</body></html>
